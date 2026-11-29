@@ -1,88 +1,74 @@
 {
-  "updatedAt": "2026-11-28T06:46-05:00",
-  "rowsInSheet": 666,
+  "updatedAt": "2026-11-29T03:51-05:00",
+  "rowsInSheet": 711,
   "hidden": 0,
-  "published": 633,
+  "published": 678,
   "heldBack": [
     {
-      "row": 51,
-      "title": "Kazakhstan, Kyrgyzstan Foreign Ministers Emphasize Importance of Economic Cooperation in Meeting",
-      "problems": [
-        "no sector (Type) chosen"
-      ]
-    },
-    {
-      "row": 257,
+      "row": 277,
       "title": "Russia and Uzbekistan Expand Media and Communications Cooperation",
       "problems": [
         "no sector (Type) chosen"
       ]
     },
     {
-      "row": 259,
+      "row": 281,
       "title": "Tajikistan and Asian Development Bank Discuss Water Management",
       "problems": [
         "no actor ticked (Russia, China, USA or S7)"
       ]
     },
     {
-      "row": 276,
+      "row": 301,
       "title": "Uzbekistan, China Partner in Localized Vaccine Production",
       "problems": [
         "no sector (Type) chosen"
       ]
     },
     {
-      "row": 284,
-      "title": "Tajikistan to Build Fiber-Optic Lines With China",
+      "row": 310,
+      "title": "Turkmenistan Abmassador Discusses Energy Cooperation with Kyrgyz Energy Minister",
       "problems": [
-        "severity is empty"
+        "no sector (Type) chosen"
       ]
     },
     {
-      "row": 288,
+      "row": 314,
       "title": "Unions Discuss Labor Rights in Changing Central Asia",
       "problems": [
         "no sector (Type) chosen"
       ]
     },
     {
-      "row": 289,
-      "title": "Uzbekistan Hosts Talks With China Railway Construction Over Mining Projects",
-      "problems": [
-        "severity is empty"
-      ]
-    },
-    {
-      "row": 294,
+      "row": 324,
       "title": "Kazakhstan and China Build Digital Hub in Almaty",
       "problems": [
         "severity is empty"
       ]
     },
     {
-      "row": 295,
+      "row": 325,
       "title": "Turkmenistan, Russia Convene on Bilateral Relations",
       "problems": [
         "no actor ticked (Russia, China, USA or S7)"
       ]
     },
     {
-      "row": 305,
+      "row": 335,
       "title": "Russia, Kazakhstan Expect $30 Billion Trade in 2026",
       "problems": [
         "no sector (Type) chosen"
       ]
     },
     {
-      "row": 306,
+      "row": 336,
       "title": "Putin Request Negotiations with Kazakhstan and Uzbekistan on Mutual Arms Supplies",
       "problems": [
         "no sector (Type) chosen"
       ]
     },
     {
-      "row": 309,
+      "row": 339,
       "title": "Uzbekistan’s Uzatom, Russia’s Rosatom Collaborate on Nuclear Power Project",
       "problems": [
         "severity is empty",
@@ -90,21 +76,21 @@
       ]
     },
     {
-      "row": 310,
+      "row": 340,
       "title": "China and Kazakhstan Launch Health Center",
       "problems": [
         "no sector (Type) chosen"
       ]
     },
     {
-      "row": 312,
+      "row": 342,
       "title": "Russia Resumes Funding for Russian-Tajik Slavonic University",
       "problems": [
         "severity is empty"
       ]
     },
     {
-      "row": 321,
+      "row": 353,
       "title": "Chinese Airline Will Launch New Flights to Kazakhstan",
       "problems": [
         "severity is empty",
@@ -112,56 +98,56 @@
       ]
     },
     {
-      "row": 352,
+      "row": 385,
       "title": "Azerbaijan's Ambassador Meets With Uzbekistan Minister of Investments, Industry, and Trade, Laziz Kudratov",
       "problems": [
         "no sector (Type) chosen"
       ]
     },
     {
-      "row": 369,
+      "row": 402,
       "title": "Kyrgyzstan Increases Berry Exports to Russia",
       "problems": [
         "link is not a single web address"
       ]
     },
     {
-      "row": 383,
+      "row": 416,
       "title": "Official Footage Confirms Uzbekistan's Use of Chinese Fighter Jets",
       "problems": [
         "no sector (Type) chosen"
       ]
     },
     {
-      "row": 384,
+      "row": 417,
       "title": "Kazakhstan Designated Compliant with US Fiscal Transparency Requirements",
       "problems": [
         "severity is empty"
       ]
     },
     {
-      "row": 385,
+      "row": 418,
       "title": "Kyrgyzstan Designated Compliant with US Fiscal Transparency Requirements",
       "problems": [
         "severity is empty"
       ]
     },
     {
-      "row": 395,
+      "row": 429,
       "title": "Russia, Kyrgyzstan Expand Interior Ministry Offices",
       "problems": [
         "no sector (Type) chosen"
       ]
     },
     {
-      "row": 396,
+      "row": 430,
       "title": "Russia Emphasizes Tajik-Afghan Border Security",
       "problems": [
         "no sector (Type) chosen"
       ]
     },
     {
-      "row": 399,
+      "row": 433,
       "title": "Uzbek Court Sentences Citizen for Joining Russia's War in Ukraine",
       "problems": [
         "no sector (Type) chosen",
@@ -169,35 +155,42 @@
       ]
     },
     {
-      "row": 400,
+      "row": 434,
       "title": "Russia, Uzbekistan Increase Railway Digitalization",
       "problems": [
         "no actor ticked (Russia, China, USA or S7)"
       ]
     },
     {
-      "row": 415,
+      "row": 450,
       "title": "Kyrgyzstan's Economy Rises 11% in 2025",
       "problems": [
         "no sector (Type) chosen"
       ]
     },
     {
-      "row": 473,
+      "row": 459,
+      "title": "Turkmenistan, Tajikistan Discuss Transport Connectivity, Trad",
+      "problems": [
+        "link is empty"
+      ]
+    },
+    {
+      "row": 511,
       "title": "Proposed Mining Company Merger Opens Kazakhstan's Tungsten Business to US",
       "problems": [
         "no sector (Type) chosen"
       ]
     },
     {
-      "row": 546,
+      "row": 585,
       "title": "President Mirziyoyev Urges International Support for Central Asia in Climate Crisis",
       "problems": [
         "link is empty"
       ]
     },
     {
-      "row": 664,
+      "row": 708,
       "title": "",
       "problems": [
         "date is empty",
@@ -209,7 +202,7 @@
       ]
     },
     {
-      "row": 665,
+      "row": 709,
       "title": "",
       "problems": [
         "date is empty",
@@ -222,7 +215,7 @@
       ]
     },
     {
-      "row": 666,
+      "row": 710,
       "title": "",
       "problems": [
         "date is empty",
@@ -235,7 +228,7 @@
       ]
     },
     {
-      "row": 667,
+      "row": 711,
       "title": "",
       "problems": [
         "date is empty",
@@ -248,7 +241,20 @@
       ]
     },
     {
-      "row": 670,
+      "row": 713,
+      "title": "",
+      "problems": [
+        "date is empty",
+        "unknown sector \"Include updates since 13 November as well\"",
+        "severity is empty",
+        "Location is empty",
+        "no actor ticked (Russia, China, USA or S7)",
+        "title is empty",
+        "link is empty"
+      ]
+    },
+    {
+      "row": 714,
       "title": "",
       "problems": [
         "date is empty",
@@ -261,7 +267,7 @@
       ]
     },
     {
-      "row": 671,
+      "row": 715,
       "title": "",
       "problems": [
         "date is empty",
@@ -276,42 +282,49 @@
   ],
   "notes": [
     {
-      "row": 664,
+      "row": 708,
       "title": "",
       "notes": [
         "description is empty"
       ]
     },
     {
-      "row": 665,
+      "row": 709,
       "title": "",
       "notes": [
         "description is empty"
       ]
     },
     {
-      "row": 666,
+      "row": 710,
       "title": "",
       "notes": [
         "description is empty"
       ]
     },
     {
-      "row": 667,
+      "row": 711,
       "title": "",
       "notes": [
         "description is empty"
       ]
     },
     {
-      "row": 670,
+      "row": 713,
       "title": "",
       "notes": [
         "description is empty"
       ]
     },
     {
-      "row": 671,
+      "row": 714,
+      "title": "",
+      "notes": [
+        "description is empty"
+      ]
+    },
+    {
+      "row": 715,
       "title": "",
       "notes": [
         "description is empty"
