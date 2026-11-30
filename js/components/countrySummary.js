@@ -48,7 +48,7 @@ export function createCountrySummary(ctx) {
           <h2 class="cs-name">${esc(c)}</h2>
         </div>
         ${p ? `<div class="cs-leader"><span class="cs-leader-title">${esc(p.leader.title)}</span> <span class="cs-leader-name">${esc(p.leader.name)}</span>${p.leader.note ? `<span class="cs-leader-note">${esc(p.leader.note)}</span>` : ""}</div>` : ""}
-        <button class="link-btn cs-clear" aria-label="Clear country selection">Back to all of Central Asia</button>
+        <button class="btn-outline cs-clear" aria-label="Clear country selection"><span aria-hidden="true">←</span> All of Central Asia</button>
       </div>
       ${p ? `<dl class="cs-facts">${facts}</dl>
       <details class="cs-sources"><summary>Sources and definitions</summary>

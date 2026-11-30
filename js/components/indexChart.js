@@ -61,7 +61,7 @@ export function createIndexChart(ctx) {
 
   /* ---- controls (built once) ---- */
   toggles.innerHTML = cfg.indices.map((ix) =>
-    `<button class="ic-toggle" data-key="${ix.key}" title="${esc(ix.name)}"><span class="swatch" style="background:${ix.color}"></span>${ix.key}</button>`
+    `<button class="ic-toggle" data-key="${ix.key}" title="${esc(ix.name)}"><span class="swatch" style="background:${ix.color}"></span>${ix.key}<span class="ic-toggle-name">${esc(ix.name)}</span></button>`
   ).join("");
   toggles.querySelectorAll("button").forEach((b) => b.addEventListener("click", () => {
     const on = new Set(store.get().indices);

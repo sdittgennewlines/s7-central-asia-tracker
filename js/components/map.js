@@ -43,7 +43,7 @@ const BUBBLE_AT = {
 };
 // Grey labels for neighbouring countries and the Caspian.
 const CONTEXT_LABELS = [
-  ["Russia", 80, 54.6], ["China", 83, 38.2], ["Afghanistan", 66, 35.4],
+  ["Russia", 60, 55.2], ["China", 83, 38.2], ["Afghanistan", 66, 35.4],
   ["Iran", 53.5, 35.4], ["Pakistan", 72, 34.9], ["Caspian Sea", 51.2, 42.9, true]
 ];
 // Bubble size: area proportional to count, on a fixed scale so sizes stay
@@ -129,6 +129,27 @@ export function createMap(ctx) {
     return out.join("");
   }
 
+  /**
+   * The map legend: a small sample ring with arrows explaining what the big
+   * number and the coloured ring mean. The sector colours themselves are
+   * keyed by the Sectors checkboxes above the feed.
+   */
+  function legend(total, filtered) {
+    const x = 600, y = 12, w = 388, h = 100;
+    const cx = x + 44, cy = y + 50, R = 30, r = R * CORE;
+    // A sample ring using the first four sector colours.
+    const sample = cfg.sectors.slice(0, 4).map((s, i) => `<path d="${arcPath(cx, cy, r, R, (i * Math.PI) / 2, ((i + 1) * Math.PI) / 2)}" fill="${s.color}"/>`).join("");
+    return `<g class="map-legend" aria-hidden="true">
+      <rect class="map-legend-box" x="${x}" y="${y}" width="${w}" height="${h}" rx="3"/>
+      ${sample}
+      <text class="map-legend-n" x="${cx}" y="${cy}" dy=".35em" text-anchor="middle">12</text>
+      <text class="map-legend-t" x="${x + 88}" y="${y + 30}"><tspan class="map-legend-strong">Number</tspan> = incidents in that country</text>
+      <text class="map-legend-t" x="${x + 88}" y="${y + 50}"><tspan class="map-legend-strong">Ring</tspan> = their split by sector</text>
+      <text class="map-legend-s" x="${x + 88}" y="${y + 67}">(colours as in the Sectors list by the feed)</text>
+      <text class="map-legend-s" x="${x + 88}" y="${y + 86}">${plural(total, "incident")}${filtered ? " match the filters" : " in total"}; multi-country ones count in each</text>
+    </g>`;
+  }
+
   function render(state) {
     const f = state.filters;
     const { byCountry, total } = tally(f);
@@ -147,8 +168,9 @@ export function createMap(ctx) {
     });
     // 3. Bubbles.
     cfg.scoredCountries.forEach((c) => svg.push(bubble(c, byCountry[c], c === state.country)));
-    // 4. A one-line key in the corner (the sector colours are keyed by the feed's checkboxes).
-    svg.push(`<text class="map-key" x="14" y="${H - 14}">${plural(total, "incident")}${isFiltered(f) ? " match the filters" : ""} · number = incidents in each country (multi-country incidents count in each) · ring = share by sector</text>`);
+    // 4. Legend (top-right, over empty Siberian steppe): a sample ring
+    //    labelled "number = incidents", "ring = sectors".
+    svg.push(legend(total, isFiltered(f)));
     svg.push("</g></svg>");
     el.innerHTML = svg.join("");
 

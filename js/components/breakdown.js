@@ -158,11 +158,11 @@ export function createBreakdown(ctx) {
 
     if (state.country) {
       title.textContent = `How ${state.country}'s indices add up`;
-      sub.textContent = `${windowLabel(keys)}. Each index is built from eight sectors of equal weight. ${inProgressNote}`;
+      sub.textContent = `${windowLabel(keys)}. Each index (0–100) measures how broad and how significant one outside power's engagement with ${state.country} was; it is built from eight sectors of equal weight. ${inProgressNote}`;
       renderSectorTable(state.country, keys);
     } else {
       title.textContent = "The four indices across Central Asia";
-      sub.textContent = `${windowLabel(keys)}. Each index runs from 0 to 100. Numbers in brackets are incident counts. Select a country to see how its scores add up. ${inProgressNote}`;
+      sub.textContent = `${windowLabel(keys)}. Each index scores, from 0 to 100, how broad and how significant one outside power's engagement with a country was. Numbers in brackets are incident counts. Select a country to see how its scores add up. ${inProgressNote}`;
       renderCountryTable(el, ctx, keys);
     }
   }
