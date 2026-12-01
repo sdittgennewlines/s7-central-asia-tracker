@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-11-30T04:52-05:00",
-  "rowsInSheet": 711,
+  "updatedAt": "2026-12-01T11:05-05:00",
+  "rowsInSheet": 717,
   "hidden": 0,
-  "published": 678,
+  "published": 692,
   "heldBack": [
     {
       "row": 277,
@@ -33,13 +33,6 @@
       ]
     },
     {
-      "row": 314,
-      "title": "Unions Discuss Labor Rights in Changing Central Asia",
-      "problems": [
-        "no sector (Type) chosen"
-      ]
-    },
-    {
       "row": 324,
       "title": "Kazakhstan and China Build Digital Hub in Almaty",
       "problems": [
@@ -54,32 +47,11 @@
       ]
     },
     {
-      "row": 335,
-      "title": "Russia, Kazakhstan Expect $30 Billion Trade in 2026",
-      "problems": [
-        "no sector (Type) chosen"
-      ]
-    },
-    {
-      "row": 336,
-      "title": "Putin Request Negotiations with Kazakhstan and Uzbekistan on Mutual Arms Supplies",
-      "problems": [
-        "no sector (Type) chosen"
-      ]
-    },
-    {
       "row": 339,
       "title": "Uzbekistan’s Uzatom, Russia’s Rosatom Collaborate on Nuclear Power Project",
       "problems": [
         "severity is empty",
         "no actor ticked (Russia, China, USA or S7)"
-      ]
-    },
-    {
-      "row": 340,
-      "title": "China and Kazakhstan Launch Health Center",
-      "problems": [
-        "no sector (Type) chosen"
       ]
     },
     {
@@ -98,24 +70,10 @@
       ]
     },
     {
-      "row": 385,
-      "title": "Azerbaijan's Ambassador Meets With Uzbekistan Minister of Investments, Industry, and Trade, Laziz Kudratov",
-      "problems": [
-        "no sector (Type) chosen"
-      ]
-    },
-    {
       "row": 402,
       "title": "Kyrgyzstan Increases Berry Exports to Russia",
       "problems": [
         "link is not a single web address"
-      ]
-    },
-    {
-      "row": 416,
-      "title": "Official Footage Confirms Uzbekistan's Use of Chinese Fighter Jets",
-      "problems": [
-        "no sector (Type) chosen"
       ]
     },
     {
@@ -133,21 +91,7 @@
       ]
     },
     {
-      "row": 429,
-      "title": "Russia, Kyrgyzstan Expand Interior Ministry Offices",
-      "problems": [
-        "no sector (Type) chosen"
-      ]
-    },
-    {
-      "row": 430,
-      "title": "Russia Emphasizes Tajik-Afghan Border Security",
-      "problems": [
-        "no sector (Type) chosen"
-      ]
-    },
-    {
-      "row": 433,
+      "row": 434,
       "title": "Uzbek Court Sentences Citizen for Joining Russia's War in Ukraine",
       "problems": [
         "no sector (Type) chosen",
@@ -155,42 +99,35 @@
       ]
     },
     {
-      "row": 434,
+      "row": 435,
       "title": "Russia, Uzbekistan Increase Railway Digitalization",
       "problems": [
         "no actor ticked (Russia, China, USA or S7)"
       ]
     },
     {
-      "row": 450,
-      "title": "Kyrgyzstan's Economy Rises 11% in 2025",
-      "problems": [
-        "no sector (Type) chosen"
-      ]
-    },
-    {
-      "row": 459,
+      "row": 462,
       "title": "Turkmenistan, Tajikistan Discuss Transport Connectivity, Trad",
       "problems": [
         "link is empty"
       ]
     },
     {
-      "row": 511,
+      "row": 515,
       "title": "Proposed Mining Company Merger Opens Kazakhstan's Tungsten Business to US",
       "problems": [
         "no sector (Type) chosen"
       ]
     },
     {
-      "row": 585,
+      "row": 589,
       "title": "President Mirziyoyev Urges International Support for Central Asia in Climate Crisis",
       "problems": [
         "link is empty"
       ]
     },
     {
-      "row": 708,
+      "row": 713,
       "title": "",
       "problems": [
         "date is empty",
@@ -202,7 +139,7 @@
       ]
     },
     {
-      "row": 709,
+      "row": 714,
       "title": "",
       "problems": [
         "date is empty",
@@ -215,7 +152,7 @@
       ]
     },
     {
-      "row": 710,
+      "row": 715,
       "title": "",
       "problems": [
         "date is empty",
@@ -228,7 +165,7 @@
       ]
     },
     {
-      "row": 711,
+      "row": 716,
       "title": "",
       "problems": [
         "date is empty",
@@ -241,7 +178,20 @@
       ]
     },
     {
-      "row": 713,
+      "row": 717,
+      "title": "",
+      "problems": [
+        "date is empty",
+        "unknown sector \"Tajikistan (Jan/Feb)\"",
+        "severity is empty",
+        "Location is empty",
+        "no actor ticked (Russia, China, USA or S7)",
+        "title is empty",
+        "link is empty"
+      ]
+    },
+    {
+      "row": 718,
       "title": "",
       "problems": [
         "date is empty",
@@ -254,7 +204,7 @@
       ]
     },
     {
-      "row": 714,
+      "row": 719,
       "title": "",
       "problems": [
         "date is empty",
@@ -267,7 +217,7 @@
       ]
     },
     {
-      "row": 715,
+      "row": 720,
       "title": "",
       "problems": [
         "date is empty",
@@ -282,34 +232,6 @@
   ],
   "notes": [
     {
-      "row": 708,
-      "title": "",
-      "notes": [
-        "description is empty"
-      ]
-    },
-    {
-      "row": 709,
-      "title": "",
-      "notes": [
-        "description is empty"
-      ]
-    },
-    {
-      "row": 710,
-      "title": "",
-      "notes": [
-        "description is empty"
-      ]
-    },
-    {
-      "row": 711,
-      "title": "",
-      "notes": [
-        "description is empty"
-      ]
-    },
-    {
       "row": 713,
       "title": "",
       "notes": [
@@ -325,6 +247,41 @@
     },
     {
       "row": 715,
+      "title": "",
+      "notes": [
+        "description is empty"
+      ]
+    },
+    {
+      "row": 716,
+      "title": "",
+      "notes": [
+        "description is empty"
+      ]
+    },
+    {
+      "row": 717,
+      "title": "",
+      "notes": [
+        "description is empty"
+      ]
+    },
+    {
+      "row": 718,
+      "title": "",
+      "notes": [
+        "description is empty"
+      ]
+    },
+    {
+      "row": 719,
+      "title": "",
+      "notes": [
+        "description is empty"
+      ]
+    },
+    {
+      "row": 720,
       "title": "",
       "notes": [
         "description is empty"
