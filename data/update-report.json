@@ -1,53 +1,53 @@
 {
-  "updatedAt": "2026-12-01T11:05-05:00",
-  "rowsInSheet": 717,
+  "updatedAt": "2026-12-02T08:53-05:00",
+  "rowsInSheet": 723,
   "hidden": 0,
-  "published": 692,
+  "published": 698,
   "heldBack": [
     {
-      "row": 277,
+      "row": 279,
       "title": "Russia and Uzbekistan Expand Media and Communications Cooperation",
       "problems": [
         "no sector (Type) chosen"
       ]
     },
     {
-      "row": 281,
+      "row": 283,
       "title": "Tajikistan and Asian Development Bank Discuss Water Management",
       "problems": [
         "no actor ticked (Russia, China, USA or S7)"
       ]
     },
     {
-      "row": 301,
+      "row": 303,
       "title": "Uzbekistan, China Partner in Localized Vaccine Production",
       "problems": [
         "no sector (Type) chosen"
       ]
     },
     {
-      "row": 310,
+      "row": 312,
       "title": "Turkmenistan Abmassador Discusses Energy Cooperation with Kyrgyz Energy Minister",
       "problems": [
         "no sector (Type) chosen"
       ]
     },
     {
-      "row": 324,
+      "row": 326,
       "title": "Kazakhstan and China Build Digital Hub in Almaty",
       "problems": [
         "severity is empty"
       ]
     },
     {
-      "row": 325,
+      "row": 327,
       "title": "Turkmenistan, Russia Convene on Bilateral Relations",
       "problems": [
         "no actor ticked (Russia, China, USA or S7)"
       ]
     },
     {
-      "row": 339,
+      "row": 341,
       "title": "Uzbekistan’s Uzatom, Russia’s Rosatom Collaborate on Nuclear Power Project",
       "problems": [
         "severity is empty",
@@ -55,14 +55,14 @@
       ]
     },
     {
-      "row": 342,
+      "row": 344,
       "title": "Russia Resumes Funding for Russian-Tajik Slavonic University",
       "problems": [
         "severity is empty"
       ]
     },
     {
-      "row": 353,
+      "row": 355,
       "title": "Chinese Airline Will Launch New Flights to Kazakhstan",
       "problems": [
         "severity is empty",
@@ -70,28 +70,28 @@
       ]
     },
     {
-      "row": 402,
+      "row": 404,
       "title": "Kyrgyzstan Increases Berry Exports to Russia",
       "problems": [
         "link is not a single web address"
       ]
     },
     {
-      "row": 417,
+      "row": 419,
       "title": "Kazakhstan Designated Compliant with US Fiscal Transparency Requirements",
       "problems": [
         "severity is empty"
       ]
     },
     {
-      "row": 418,
+      "row": 420,
       "title": "Kyrgyzstan Designated Compliant with US Fiscal Transparency Requirements",
       "problems": [
         "severity is empty"
       ]
     },
     {
-      "row": 434,
+      "row": 436,
       "title": "Uzbek Court Sentences Citizen for Joining Russia's War in Ukraine",
       "problems": [
         "no sector (Type) chosen",
@@ -99,35 +99,35 @@
       ]
     },
     {
-      "row": 435,
+      "row": 437,
       "title": "Russia, Uzbekistan Increase Railway Digitalization",
       "problems": [
         "no actor ticked (Russia, China, USA or S7)"
       ]
     },
     {
-      "row": 462,
+      "row": 464,
       "title": "Turkmenistan, Tajikistan Discuss Transport Connectivity, Trad",
       "problems": [
         "link is empty"
       ]
     },
     {
-      "row": 515,
+      "row": 517,
       "title": "Proposed Mining Company Merger Opens Kazakhstan's Tungsten Business to US",
       "problems": [
         "no sector (Type) chosen"
       ]
     },
     {
-      "row": 589,
+      "row": 591,
       "title": "President Mirziyoyev Urges International Support for Central Asia in Climate Crisis",
       "problems": [
         "link is empty"
       ]
     },
     {
-      "row": 713,
+      "row": 719,
       "title": "",
       "problems": [
         "date is empty",
@@ -139,7 +139,7 @@
       ]
     },
     {
-      "row": 714,
+      "row": 720,
       "title": "",
       "problems": [
         "date is empty",
@@ -152,7 +152,7 @@
       ]
     },
     {
-      "row": 715,
+      "row": 721,
       "title": "",
       "problems": [
         "date is empty",
@@ -165,7 +165,7 @@
       ]
     },
     {
-      "row": 716,
+      "row": 722,
       "title": "",
       "problems": [
         "date is empty",
@@ -178,7 +178,7 @@
       ]
     },
     {
-      "row": 717,
+      "row": 723,
       "title": "",
       "problems": [
         "date is empty",
@@ -191,7 +191,7 @@
       ]
     },
     {
-      "row": 718,
+      "row": 724,
       "title": "",
       "problems": [
         "date is empty",
@@ -204,7 +204,7 @@
       ]
     },
     {
-      "row": 719,
+      "row": 725,
       "title": "",
       "problems": [
         "date is empty",
@@ -217,7 +217,7 @@
       ]
     },
     {
-      "row": 720,
+      "row": 726,
       "title": "",
       "problems": [
         "date is empty",
@@ -232,48 +232,6 @@
   ],
   "notes": [
     {
-      "row": 713,
-      "title": "",
-      "notes": [
-        "description is empty"
-      ]
-    },
-    {
-      "row": 714,
-      "title": "",
-      "notes": [
-        "description is empty"
-      ]
-    },
-    {
-      "row": 715,
-      "title": "",
-      "notes": [
-        "description is empty"
-      ]
-    },
-    {
-      "row": 716,
-      "title": "",
-      "notes": [
-        "description is empty"
-      ]
-    },
-    {
-      "row": 717,
-      "title": "",
-      "notes": [
-        "description is empty"
-      ]
-    },
-    {
-      "row": 718,
-      "title": "",
-      "notes": [
-        "description is empty"
-      ]
-    },
-    {
       "row": 719,
       "title": "",
       "notes": [
@@ -282,6 +240,48 @@
     },
     {
       "row": 720,
+      "title": "",
+      "notes": [
+        "description is empty"
+      ]
+    },
+    {
+      "row": 721,
+      "title": "",
+      "notes": [
+        "description is empty"
+      ]
+    },
+    {
+      "row": 722,
+      "title": "",
+      "notes": [
+        "description is empty"
+      ]
+    },
+    {
+      "row": 723,
+      "title": "",
+      "notes": [
+        "description is empty"
+      ]
+    },
+    {
+      "row": 724,
+      "title": "",
+      "notes": [
+        "description is empty"
+      ]
+    },
+    {
+      "row": 725,
+      "title": "",
+      "notes": [
+        "description is empty"
+      ]
+    },
+    {
+      "row": 726,
       "title": "",
       "notes": [
         "description is empty"
