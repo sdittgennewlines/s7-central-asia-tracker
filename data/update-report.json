@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-04T04:10-05:00",
-  "rowsInSheet": 723,
+  "updatedAt": "2026-12-05T04:05-05:00",
+  "rowsInSheet": 736,
   "hidden": 0,
-  "published": 698,
+  "published": 707,
   "heldBack": [
     {
       "row": 279,
@@ -91,7 +91,7 @@
       ]
     },
     {
-      "row": 436,
+      "row": 437,
       "title": "Uzbek Court Sentences Citizen for Joining Russia's War in Ukraine",
       "problems": [
         "no sector (Type) chosen",
@@ -99,35 +99,42 @@
       ]
     },
     {
-      "row": 437,
+      "row": 438,
       "title": "Russia, Uzbekistan Increase Railway Digitalization",
       "problems": [
         "no actor ticked (Russia, China, USA or S7)"
       ]
     },
     {
-      "row": 464,
+      "row": 466,
       "title": "Turkmenistan, Tajikistan Discuss Transport Connectivity, Trad",
       "problems": [
         "link is empty"
       ]
     },
     {
-      "row": 517,
+      "row": 518,
       "title": "Proposed Mining Company Merger Opens Kazakhstan's Tungsten Business to US",
       "problems": [
         "no sector (Type) chosen"
       ]
     },
     {
-      "row": 591,
+      "row": 592,
       "title": "President Mirziyoyev Urges International Support for Central Asia in Climate Crisis",
       "problems": [
         "link is empty"
       ]
     },
     {
-      "row": 719,
+      "row": 652,
+      "title": "Kazakh, Kyrgyz, Tajik Presidents Attend CSTO Meeting",
+      "problems": [
+        "link is not a single web address"
+      ]
+    },
+    {
+      "row": 729,
       "title": "",
       "problems": [
         "date is empty",
@@ -139,59 +146,19 @@
       ]
     },
     {
-      "row": 720,
+      "row": 730,
       "title": "",
       "problems": [
         "date is empty",
-        "no sector (Type) chosen",
-        "severity \"Water\" is not 1-4",
-        "Location is empty",
-        "no actor ticked (Russia, China, USA or S7)",
-        "title is empty",
-        "link is empty"
-      ]
-    },
-    {
-      "row": 721,
-      "title": "",
-      "problems": [
-        "date is empty",
-        "no sector (Type) chosen",
-        "severity \"Agriculture/industry\" is not 1-4",
-        "Location is empty",
-        "no actor ticked (Russia, China, USA or S7)",
-        "title is empty",
-        "link is empty"
-      ]
-    },
-    {
-      "row": 722,
-      "title": "",
-      "problems": [
-        "date is empty",
-        "no sector (Type) chosen",
-        "severity \"Transport\" is not 1-4",
-        "Location is empty",
-        "no actor ticked (Russia, China, USA or S7)",
-        "title is empty",
-        "link is empty"
-      ]
-    },
-    {
-      "row": 723,
-      "title": "",
-      "problems": [
-        "date is empty",
-        "unknown sector \"Tajikistan (Jan/Feb)\"",
+        "unknown sector \"Add countries as their bilateral relations are checked\"",
         "severity is empty",
-        "Location is empty",
         "no actor ticked (Russia, China, USA or S7)",
         "title is empty",
         "link is empty"
       ]
     },
     {
-      "row": 724,
+      "row": 734,
       "title": "",
       "problems": [
         "date is empty",
@@ -204,7 +171,7 @@
       ]
     },
     {
-      "row": 725,
+      "row": 735,
       "title": "",
       "problems": [
         "date is empty",
@@ -217,7 +184,7 @@
       ]
     },
     {
-      "row": 726,
+      "row": 736,
       "title": "",
       "problems": [
         "date is empty",
@@ -228,60 +195,161 @@
         "title is empty",
         "link is empty"
       ]
+    },
+    {
+      "row": 737,
+      "title": "",
+      "problems": [
+        "date is empty",
+        "unknown sector \"Stories to add to CAT\"",
+        "unknown sector \"not significant enough for China-Central Asia monitor\"",
+        "severity \"Also add stories from this week's China-Central Asia monitor https://washingtonier-my.sharepoint.com/:w:/r/personal/ekokorin_newlinesinstitute_org/_layouts/15/Doc.aspx?sourcedoc=%7BF307F8BA-3D90-44F6-A847-B2F22652F863%7D&file=12032026%20China-Central%20Asia%20Monitor.docx&fromShare=true&action=default&mobileredirect=true\" is not 1-4",
+        "Location is empty",
+        "no actor ticked (Russia, China, USA or S7)",
+        "title is empty",
+        "link is empty"
+      ]
+    },
+    {
+      "row": 738,
+      "title": "",
+      "problems": [
+        "date is empty",
+        "unknown sector \"Nov 30- China/Tajikistan strengthens cooperation in tourism\"",
+        "severity is empty",
+        "Location is empty",
+        "no actor ticked (Russia, China, USA or S7)",
+        "title is empty",
+        "link is empty"
+      ]
+    },
+    {
+      "row": 739,
+      "title": "",
+      "problems": [
+        "date is empty",
+        "unknown sector \"December 1- Turkmenistan Minister of Culture meets China Ambassador\"",
+        "severity is empty",
+        "Location is empty",
+        "no actor ticked (Russia, China, USA or S7)",
+        "title is empty",
+        "link is empty"
+      ]
+    },
+    {
+      "row": 740,
+      "title": "",
+      "problems": [
+        "date is empty",
+        "unknown sector \"Discussed development of cultural exchanges/expansion of humanitarian cooperation between countries.\"",
+        "severity is empty",
+        "Location is empty",
+        "no actor ticked (Russia, China, USA or S7)",
+        "title is empty",
+        "link is empty"
+      ]
+    },
+    {
+      "row": 741,
+      "title": "",
+      "problems": [
+        "date is empty",
+        "unknown sector \"Tajikistan Tourism Committee met with Chinese corporations\"",
+        "severity is empty",
+        "Location is empty",
+        "no actor ticked (Russia, China, USA or S7)",
+        "title is empty",
+        "link is empty"
+      ]
+    },
+    {
+      "row": 742,
+      "title": "",
+      "problems": [
+        "date is empty",
+        "unknown sector \"Dec 2- Kyrgyzstan/China to strengthen IT\"",
+        "unknown sector \"Logistics cooperation link\"",
+        "severity is empty",
+        "Location is empty",
+        "no actor ticked (Russia, China, USA or S7)",
+        "title is empty",
+        "link is empty"
+      ]
     }
   ],
   "notes": [
     {
-      "row": 719,
+      "row": 729,
       "title": "",
       "notes": [
         "description is empty"
       ]
     },
     {
-      "row": 720,
+      "row": 730,
       "title": "",
       "notes": [
         "description is empty"
       ]
     },
     {
-      "row": 721,
+      "row": 734,
       "title": "",
       "notes": [
         "description is empty"
       ]
     },
     {
-      "row": 722,
+      "row": 735,
       "title": "",
       "notes": [
         "description is empty"
       ]
     },
     {
-      "row": 723,
+      "row": 736,
       "title": "",
       "notes": [
         "description is empty"
       ]
     },
     {
-      "row": 724,
+      "row": 737,
       "title": "",
       "notes": [
         "description is empty"
       ]
     },
     {
-      "row": 725,
+      "row": 738,
       "title": "",
       "notes": [
         "description is empty"
       ]
     },
     {
-      "row": 726,
+      "row": 739,
+      "title": "",
+      "notes": [
+        "description is empty"
+      ]
+    },
+    {
+      "row": 740,
+      "title": "",
+      "notes": [
+        "description is empty"
+      ]
+    },
+    {
+      "row": 741,
+      "title": "",
+      "notes": [
+        "description is empty"
+      ]
+    },
+    {
+      "row": 742,
       "title": "",
       "notes": [
         "description is empty"
