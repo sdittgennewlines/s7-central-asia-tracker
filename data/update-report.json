@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-05T04:05-05:00",
+  "updatedAt": "2026-12-06T02:34-05:00",
   "rowsInSheet": 736,
   "hidden": 0,
-  "published": 707,
+  "published": 708,
   "heldBack": [
     {
       "row": 279,
@@ -134,7 +134,7 @@
       ]
     },
     {
-      "row": 729,
+      "row": 730,
       "title": "",
       "problems": [
         "date is empty",
@@ -146,7 +146,7 @@
       ]
     },
     {
-      "row": 730,
+      "row": 731,
       "title": "",
       "problems": [
         "date is empty",
@@ -158,7 +158,7 @@
       ]
     },
     {
-      "row": 734,
+      "row": 735,
       "title": "",
       "problems": [
         "date is empty",
@@ -171,7 +171,7 @@
       ]
     },
     {
-      "row": 735,
+      "row": 736,
       "title": "",
       "problems": [
         "date is empty",
@@ -184,7 +184,7 @@
       ]
     },
     {
-      "row": 736,
+      "row": 737,
       "title": "",
       "problems": [
         "date is empty",
@@ -197,7 +197,7 @@
       ]
     },
     {
-      "row": 737,
+      "row": 738,
       "title": "",
       "problems": [
         "date is empty",
@@ -211,7 +211,7 @@
       ]
     },
     {
-      "row": 738,
+      "row": 739,
       "title": "",
       "problems": [
         "date is empty",
@@ -224,7 +224,7 @@
       ]
     },
     {
-      "row": 739,
+      "row": 740,
       "title": "",
       "problems": [
         "date is empty",
@@ -237,7 +237,7 @@
       ]
     },
     {
-      "row": 740,
+      "row": 741,
       "title": "",
       "problems": [
         "date is empty",
@@ -250,7 +250,7 @@
       ]
     },
     {
-      "row": 741,
+      "row": 742,
       "title": "",
       "problems": [
         "date is empty",
@@ -261,30 +261,9 @@
         "title is empty",
         "link is empty"
       ]
-    },
-    {
-      "row": 742,
-      "title": "",
-      "problems": [
-        "date is empty",
-        "unknown sector \"Dec 2- Kyrgyzstan/China to strengthen IT\"",
-        "unknown sector \"Logistics cooperation link\"",
-        "severity is empty",
-        "Location is empty",
-        "no actor ticked (Russia, China, USA or S7)",
-        "title is empty",
-        "link is empty"
-      ]
     }
   ],
   "notes": [
-    {
-      "row": 729,
-      "title": "",
-      "notes": [
-        "description is empty"
-      ]
-    },
     {
       "row": 730,
       "title": "",
@@ -293,7 +272,7 @@
       ]
     },
     {
-      "row": 734,
+      "row": 731,
       "title": "",
       "notes": [
         "description is empty"
