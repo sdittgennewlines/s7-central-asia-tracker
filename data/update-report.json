@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-07T03:13-05:00",
-  "rowsInSheet": 741,
+  "updatedAt": "2026-12-10T12:18-05:00",
+  "rowsInSheet": 785,
   "hidden": 0,
-  "published": 717,
+  "published": 758,
   "heldBack": [
     {
       "row": 279,
@@ -113,7 +113,7 @@
       ]
     },
     {
-      "row": 518,
+      "row": 519,
       "title": "Proposed Mining Company Merger Opens Kazakhstan's Tungsten Business to US",
       "problems": [
         "no sector (Type) chosen"
@@ -134,11 +134,18 @@
       ]
     },
     {
-      "row": 739,
+      "row": 670,
+      "title": "",
+      "problems": [
+        "title is empty"
+      ]
+    },
+    {
+      "row": 781,
       "title": "",
       "problems": [
         "date is empty",
-        "unknown sector \"October-November\"",
+        "no sector (Type) chosen",
         "severity \"Country occuring in ->\" is not 1-4",
         "no actor ticked (Russia, China, USA or S7)",
         "title is empty",
@@ -146,23 +153,11 @@
       ]
     },
     {
-      "row": 740,
+      "row": 782,
       "title": "",
       "problems": [
         "date is empty",
         "unknown sector \"Remove countries as their bilateral relations are checked\"",
-        "severity is empty",
-        "no actor ticked (Russia, China, USA or S7)",
-        "title is empty",
-        "link is empty"
-      ]
-    },
-    {
-      "row": 744,
-      "title": "",
-      "problems": [
-        "date is empty",
-        "unknown sector \"Include updates since 13 November as well\"",
         "severity is empty",
         "Location is empty",
         "no actor ticked (Russia, China, USA or S7)",
@@ -171,7 +166,20 @@
       ]
     },
     {
-      "row": 745,
+      "row": 786,
+      "title": "",
+      "problems": [
+        "date is empty",
+        "unknown sector \"Konrad Note to self: Updated until 4 December\"",
+        "severity is empty",
+        "Location is empty",
+        "no actor ticked (Russia, China, USA or S7)",
+        "title is empty",
+        "link is empty"
+      ]
+    },
+    {
+      "row": 787,
       "title": "",
       "problems": [
         "date is empty",
@@ -184,7 +192,7 @@
       ]
     },
     {
-      "row": 746,
+      "row": 788,
       "title": "",
       "problems": [
         "date is empty",
@@ -197,11 +205,41 @@
       ]
     },
     {
-      "row": 748,
+      "row": 789,
       "title": "",
       "problems": [
         "date is empty",
-        "unknown sector \"https://www.railwaygazette.com/kazakhstan/2026/11/10/kazakhstan-uzbekistan-freight-railway-opens-to-relieve-border-crossing/\"",
+        "unknown sector \"[continue here]\"",
+        "severity is empty",
+        "Location is empty",
+        "no actor ticked (Russia, China, USA or S7)",
+        "title is empty",
+        "link is empty"
+      ]
+    },
+    {
+      "row": 791,
+      "title": "",
+      "problems": [
+        "date is empty",
+        "unknown sector \"Upon subscription make sure to add pension\"",
+        "unknown sector \"valley story from AKI Press https://m.akipress.com/news:932187:Tajikistan_proposes_joint_Fergana_Valley_land_restoration_projects_with_Kyrgyzstan_and_Uzbekistan/\"",
+        "severity is empty",
+        "Location is empty",
+        "no actor ticked (Russia, China, USA or S7)",
+        "title is empty",
+        "link is empty"
+      ]
+    },
+    {
+      "row": 792,
+      "title": "",
+      "problems": [
+        "date is empty",
+        "unknown sector \"NOTE: Look into Silk Road Declataion. Already added Uzbeksitan\"",
+        "unknown sector \"Kyrgyzstan signing\"",
+        "unknown sector \"but other Central Asian\"",
+        "unknown sector \"Caucausus states are considering signature\"",
         "severity is empty",
         "Location is empty",
         "no actor ticked (Russia, China, USA or S7)",
@@ -212,42 +250,56 @@
   ],
   "notes": [
     {
-      "row": 739,
+      "row": 781,
       "title": "",
       "notes": [
         "description is empty"
       ]
     },
     {
-      "row": 740,
+      "row": 782,
       "title": "",
       "notes": [
         "description is empty"
       ]
     },
     {
-      "row": 744,
+      "row": 786,
       "title": "",
       "notes": [
         "description is empty"
       ]
     },
     {
-      "row": 745,
+      "row": 787,
       "title": "",
       "notes": [
         "description is empty"
       ]
     },
     {
-      "row": 746,
+      "row": 788,
       "title": "",
       "notes": [
         "description is empty"
       ]
     },
     {
-      "row": 748,
+      "row": 789,
+      "title": "",
+      "notes": [
+        "description is empty"
+      ]
+    },
+    {
+      "row": 791,
+      "title": "",
+      "notes": [
+        "description is empty"
+      ]
+    },
+    {
+      "row": 792,
       "title": "",
       "notes": [
         "description is empty"
