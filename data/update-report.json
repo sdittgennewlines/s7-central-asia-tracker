@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-14T02:55-05:00",
-  "rowsInSheet": 785,
+  "updatedAt": "2026-12-15T00:09-05:00",
+  "rowsInSheet": 796,
   "hidden": 0,
-  "published": 758,
+  "published": 769,
   "heldBack": [
     {
       "row": 279,
@@ -141,7 +141,7 @@
       ]
     },
     {
-      "row": 781,
+      "row": 795,
       "title": "",
       "problems": [
         "date is empty",
@@ -153,11 +153,11 @@
       ]
     },
     {
-      "row": 782,
+      "row": 796,
       "title": "",
       "problems": [
         "date is empty",
-        "unknown sector \"Remove countries as their bilateral relations are checked\"",
+        "unknown sector \"Countries to check->\"",
         "severity is empty",
         "Location is empty",
         "no actor ticked (Russia, China, USA or S7)",
@@ -166,11 +166,11 @@
       ]
     },
     {
-      "row": 786,
+      "row": 800,
       "title": "",
       "problems": [
         "date is empty",
-        "unknown sector \"Konrad Note to self: Updated until 4 December\"",
+        "unknown sector \"Konrad Note to self: Updated until 14 December\"",
         "severity is empty",
         "Location is empty",
         "no actor ticked (Russia, China, USA or S7)",
@@ -179,7 +179,7 @@
       ]
     },
     {
-      "row": 787,
+      "row": 801,
       "title": "",
       "problems": [
         "date is empty",
@@ -192,7 +192,7 @@
       ]
     },
     {
-      "row": 788,
+      "row": 802,
       "title": "",
       "problems": [
         "date is empty",
@@ -205,7 +205,7 @@
       ]
     },
     {
-      "row": 789,
+      "row": 803,
       "title": "",
       "problems": [
         "date is empty",
@@ -218,7 +218,7 @@
       ]
     },
     {
-      "row": 791,
+      "row": 805,
       "title": "",
       "problems": [
         "date is empty",
@@ -232,7 +232,7 @@
       ]
     },
     {
-      "row": 792,
+      "row": 806,
       "title": "",
       "problems": [
         "date is empty",
@@ -250,56 +250,56 @@
   ],
   "notes": [
     {
-      "row": 781,
+      "row": 795,
       "title": "",
       "notes": [
         "description is empty"
       ]
     },
     {
-      "row": 782,
+      "row": 796,
       "title": "",
       "notes": [
         "description is empty"
       ]
     },
     {
-      "row": 786,
+      "row": 800,
       "title": "",
       "notes": [
         "description is empty"
       ]
     },
     {
-      "row": 787,
+      "row": 801,
       "title": "",
       "notes": [
         "description is empty"
       ]
     },
     {
-      "row": 788,
+      "row": 802,
       "title": "",
       "notes": [
         "description is empty"
       ]
     },
     {
-      "row": 789,
+      "row": 803,
       "title": "",
       "notes": [
         "description is empty"
       ]
     },
     {
-      "row": 791,
+      "row": 805,
       "title": "",
       "notes": [
         "description is empty"
       ]
     },
     {
-      "row": 792,
+      "row": 806,
       "title": "",
       "notes": [
         "description is empty"
