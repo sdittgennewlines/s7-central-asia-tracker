@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-18T01:36-05:00",
-  "rowsInSheet": 811,
+  "updatedAt": "2026-12-19T02:55-05:00",
+  "rowsInSheet": 831,
   "hidden": 0,
-  "published": 784,
+  "published": 802,
   "heldBack": [
     {
       "row": 279,
@@ -141,7 +141,21 @@
       ]
     },
     {
-      "row": 816,
+      "row": 813,
+      "title": "Uzmetkombinat Signs Agreement on Specialized IT Training with Chinese University",
+      "problems": [
+        "link is not a single web address"
+      ]
+    },
+    {
+      "row": 814,
+      "title": "Uzmetkombinat Signs Deep Processing Agreement with Chinese firm",
+      "problems": [
+        "link is not a single web address"
+      ]
+    },
+    {
+      "row": 828,
       "title": "",
       "problems": [
         "date is empty",
@@ -153,7 +167,7 @@
       ]
     },
     {
-      "row": 817,
+      "row": 829,
       "title": "",
       "problems": [
         "date is empty",
@@ -166,7 +180,7 @@
       ]
     },
     {
-      "row": 821,
+      "row": 833,
       "title": "",
       "problems": [
         "date is empty",
@@ -179,7 +193,20 @@
       ]
     },
     {
-      "row": 822,
+      "row": 834,
+      "title": "",
+      "problems": [
+        "date is empty",
+        "unknown sector \"Also: Add 1217 China-Central Asia stories\"",
+        "severity is empty",
+        "Location is empty",
+        "no actor ticked (Russia, China, USA or S7)",
+        "title is empty",
+        "link is empty"
+      ]
+    },
+    {
+      "row": 835,
       "title": "",
       "problems": [
         "date is empty",
@@ -192,7 +219,7 @@
       ]
     },
     {
-      "row": 823,
+      "row": 836,
       "title": "",
       "problems": [
         "date is empty",
@@ -205,7 +232,7 @@
       ]
     },
     {
-      "row": 824,
+      "row": 837,
       "title": "",
       "problems": [
         "date is empty",
@@ -218,21 +245,7 @@
       ]
     },
     {
-      "row": 826,
-      "title": "",
-      "problems": [
-        "date is empty",
-        "unknown sector \"Upon subscription make sure to add pension\"",
-        "unknown sector \"valley story from AKI Press https://m.akipress.com/news:932187:Tajikistan_proposes_joint_Fergana_Valley_land_restoration_projects_with_Kyrgyzstan_and_Uzbekistan/\"",
-        "severity is empty",
-        "Location is empty",
-        "no actor ticked (Russia, China, USA or S7)",
-        "title is empty",
-        "link is empty"
-      ]
-    },
-    {
-      "row": 827,
+      "row": 840,
       "title": "",
       "problems": [
         "date is empty",
@@ -250,56 +263,56 @@
   ],
   "notes": [
     {
-      "row": 816,
+      "row": 828,
       "title": "",
       "notes": [
         "description is empty"
       ]
     },
     {
-      "row": 817,
+      "row": 829,
       "title": "",
       "notes": [
         "description is empty"
       ]
     },
     {
-      "row": 821,
+      "row": 833,
       "title": "",
       "notes": [
         "description is empty"
       ]
     },
     {
-      "row": 822,
+      "row": 834,
       "title": "",
       "notes": [
         "description is empty"
       ]
     },
     {
-      "row": 823,
+      "row": 835,
       "title": "",
       "notes": [
         "description is empty"
       ]
     },
     {
-      "row": 824,
+      "row": 836,
       "title": "",
       "notes": [
         "description is empty"
       ]
     },
     {
-      "row": 826,
+      "row": 837,
       "title": "",
       "notes": [
         "description is empty"
       ]
     },
     {
-      "row": 827,
+      "row": 840,
       "title": "",
       "notes": [
         "description is empty"
