@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-28T01:34-05:00",
-  "rowsInSheet": 841,
+  "updatedAt": "2026-12-29T04:37-05:00",
+  "rowsInSheet": 849,
   "hidden": 0,
-  "published": 812,
+  "published": 820,
   "heldBack": [
     {
       "row": 279,
@@ -155,7 +155,7 @@
       ]
     },
     {
-      "row": 838,
+      "row": 848,
       "title": "",
       "problems": [
         "date is empty",
@@ -167,20 +167,19 @@
       ]
     },
     {
-      "row": 839,
+      "row": 849,
       "title": "",
       "problems": [
         "date is empty",
         "unknown sector \"Countries to check->\"",
         "severity is empty",
-        "Location is empty",
         "no actor ticked (Russia, China, USA or S7)",
         "title is empty",
         "link is empty"
       ]
     },
     {
-      "row": 843,
+      "row": 853,
       "title": "",
       "problems": [
         "date is empty",
@@ -193,7 +192,7 @@
       ]
     },
     {
-      "row": 844,
+      "row": 854,
       "title": "",
       "problems": [
         "date is empty",
@@ -206,7 +205,7 @@
       ]
     },
     {
-      "row": 845,
+      "row": 855,
       "title": "",
       "problems": [
         "date is empty",
@@ -219,7 +218,7 @@
       ]
     },
     {
-      "row": 846,
+      "row": 856,
       "title": "",
       "problems": [
         "date is empty",
@@ -232,7 +231,7 @@
       ]
     },
     {
-      "row": 847,
+      "row": 857,
       "title": "",
       "problems": [
         "date is empty",
@@ -245,7 +244,7 @@
       ]
     },
     {
-      "row": 850,
+      "row": 860,
       "title": "",
       "problems": [
         "date is empty",
@@ -263,56 +262,56 @@
   ],
   "notes": [
     {
-      "row": 838,
+      "row": 848,
       "title": "",
       "notes": [
         "description is empty"
       ]
     },
     {
-      "row": 839,
+      "row": 849,
       "title": "",
       "notes": [
         "description is empty"
       ]
     },
     {
-      "row": 843,
+      "row": 853,
       "title": "",
       "notes": [
         "description is empty"
       ]
     },
     {
-      "row": 844,
+      "row": 854,
       "title": "",
       "notes": [
         "description is empty"
       ]
     },
     {
-      "row": 845,
+      "row": 855,
       "title": "",
       "notes": [
         "description is empty"
       ]
     },
     {
-      "row": 846,
+      "row": 856,
       "title": "",
       "notes": [
         "description is empty"
       ]
     },
     {
-      "row": 847,
+      "row": 857,
       "title": "",
       "notes": [
         "description is empty"
       ]
     },
     {
-      "row": 850,
+      "row": 860,
       "title": "",
       "notes": [
         "description is empty"
